@@ -1,0 +1,115 @@
+{
+  "version": "1.0",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 1234,
+    "log_level": "info",
+    "cors_origins": [
+      "*"
+    ],
+    "server_aliases": [
+      "localhost",
+      "127.0.0.1",
+      "studio.fritz.box",
+      "studio.fritz.box.local",
+      "192.168.0.191",
+      "192.168.2.1"
+    ],
+    "sse_keepalive_mode": "off",
+    "auto_start_on_launch": false,
+    "burst_decode_mode": "light",
+    "preserve_mid_system_cache": true
+  },
+  "model": {
+    "model_dirs": [
+      "/Volumes/SCRATCH_NVM/omlx/models"
+    ],
+    "model_dir": "/Volumes/SCRATCH_NVM/omlx/models",
+    "model_fallback": false
+  },
+  "memory": {
+    "prefill_memory_guard": false,
+    "memory_guard_tier": "custom",
+    "memory_guard_custom_ceiling_gb": 55.0,
+    "soft_threshold": 0.85,
+    "hard_threshold": 0.95,
+    "prefill_safe_zone_ratio": 0.95,
+    "prefill_min_chunk_tokens": 256
+  },
+  "scheduler": {
+    "max_concurrent_requests": 4,
+    "embedding_batch_size": 128,
+    "chunked_prefill": true
+  },
+  "cache": {
+    "enabled": true,
+    "hot_cache_only": true,
+    "ssd_cache_dir": "/Volumes/SCRATCH_NVM/omlx-cache",
+    "ssd_cache_max_size": "186GB",
+    "hot_cache_max_size": "8GB",
+    "initial_cache_blocks": 4096
+  },
+  "auth": {
+    "api_key": null,
+    "secret_key": "6e0efad4960482ed6a16407b3a4f58ab0043f1a0281c51cc9dd91c100ef40c5a",
+    "skip_api_key_verification": true,
+    "sub_keys": []
+  },
+  "mcp": {
+    "config_path": null
+  },
+  "huggingface": {
+    "endpoint": "",
+    "hf_cache_enabled": false
+  },
+  "modelscope": {
+    "endpoint": ""
+  },
+  "network": {
+    "http_proxy": "",
+    "https_proxy": "",
+    "no_proxy": "",
+    "ca_bundle": ""
+  },
+  "sampling": {
+    "max_context_window": 98304,
+    "max_context_window_policy": 98304,
+    "max_tokens": 32768,
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": 0,
+    "repetition_penalty": 1.0
+  },
+  "logging": {
+    "log_dir": "/Volumes/SCRATCH_NVM/omlx/logs",
+    "retention_days": 7
+  },
+  "claude_code": {
+    "context_scaling_enabled": false,
+    "target_context_size": 200000,
+    "mode": "local",
+    "opus_model": null,
+    "sonnet_model": null,
+    "haiku_model": null
+  },
+  "integrations": {
+    "codex_model": null,
+    "opencode_model": null,
+    "openclaw_model": null,
+    "hermes_model": "Qwen3.6-35B-A3B-oQ4",
+    "pi_model": null,
+    "copilot_model": null,
+    "openclaw_tools_profile": "coding",
+    "markitdown_enabled": false,
+    "markitdown_expose_model": true,
+    "markitdown_max_file_size_mb": 25,
+    "markitdown_max_files_per_request": 5,
+    "markitdown_pdf_processing_engine": "markitdown"
+  },
+  "ui": {
+    "language": "en"
+  },
+  "idle_timeout": {
+    "idle_timeout_seconds": 300
+  }
+}
